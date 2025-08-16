@@ -1,0 +1,13 @@
+tipo:diesel:15000:100.0
+tipo:premium:28400:110.0
+tipo:extra:20700:200.0
+tipo:corriente:13500:250.0
+surtidor:Juan camilo:diesel:0.0:premium:0.0:extra:0.0:corriente:0.0
+surtidor:Santiago:diesel:0.0:premium:0.0:extra:0.0:corriente:0.0
+surtidor:Juan Esteban:diesel:0.0:premium:0.0:extra:0.0:corriente:0.0
+surtidor:David :diesel:0.0:premium:0.0:extra:0.0:corriente:0.0
+empleado:Santiago:0
+empleado:Juan Esteban:0
+empleado:Juan camilo:0
+empleado:Juan Andres:0
+empleado:David :0
